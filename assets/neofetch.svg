@@ -1,1 +1,55 @@
+<svg width="850" height="264" viewBox="0 0 850 264" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; }
+      .key { fill: #58a6ff; font-weight: 700; }
+      .val { fill: #c9d1d9; }
+      .dim { fill: #6e7681; }
+      .head { fill: #3fb950; font-weight: 700; font-size: 13.5px; }
+      .glow { animation: breathe 4s ease-in-out infinite; }
+      @keyframes breathe {
+        0%, 100% { opacity: 0.7; }
+        50% { opacity: 1; }
+      }
+    </style>
+  </defs>
 
+  <rect x="1" y="1" width="848" height="262" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5" />
+
+  
+  <g transform="translate(36, 36)">
+    <rect x="0" y="0" width="184" height="192" rx="10" fill="#161b22" stroke="#21262d" />
+    <g class="glow" transform="translate(92, 92)">
+      <polygon points="0,-58 50,-29 50,29 0,58 -50,29 -50,-29" stroke="#58a6ff" stroke-width="1.4" fill="none" />
+      <polygon points="0,-38 33,-19 33,19 0,38 -33,19 -33,-19" stroke="#3fb950" stroke-width="1" stroke-dasharray="4 3" fill="none" />
+      <text x="0" y="13" text-anchor="middle" class="mono" font-size="36" font-weight="700" fill="#f0f6fc">R</text>
+    </g>
+    <text x="92" y="176" text-anchor="middle" class="mono dim" font-size="10.5">RTXREO3060 // RIG</text>
+  </g>
+
+  
+  <g transform="translate(254, 44)">
+    <text x="0" y="0" class="mono head">rtxreo3060<tspan class="dim">@</tspan>workstation</text>
+    <text x="0" y="18" class="mono dim">───────────────────────────</text>
+
+    <text x="0" y="42" class="mono"><tspan class="key">OS</tspan><tspan class="dim">       :: </tspan><tspan class="val">Windows 11</tspan></text>
+    <text x="0" y="64" class="mono"><tspan class="key">CPU</tspan><tspan class="dim">      :: </tspan><tspan class="val">Intel Core i5-11400F</tspan></text>
+    <text x="0" y="86" class="mono"><tspan class="key">GPU</tspan><tspan class="dim">      :: </tspan><tspan class="val">NVIDIA GeForce RTX 3060 12GB</tspan></text>
+    <text x="0" y="108" class="mono"><tspan class="key">MEMORY</tspan><tspan class="dim">   :: </tspan><tspan class="val">16 GB RAM</tspan></text>
+    <text x="0" y="130" class="mono"><tspan class="key">DISPLAY</tspan><tspan class="dim">  :: </tspan><tspan class="val">Acer Nitro 27" WQHD 200Hz IPS (Dual)</tspan></text>
+    <text x="0" y="152" class="mono"><tspan class="key">AUDIO</tspan><tspan class="dim">    :: </tspan><tspan class="val">Truthear GATE IEM + CX31993 DAC (No EQ)</tspan></text>
+    <text x="0" y="174" class="mono"><tspan class="key">TOOLS</tspan><tspan class="dim">    :: </tspan><tspan class="val">Zen Browser · VS Code · JetBrains · AI Agents</tspan></text>
+
+    
+    <g transform="translate(0, 192)">
+      <rect x="0" y="0" width="26" height="12" rx="2" fill="#21262d" />
+      <rect x="30" y="0" width="26" height="12" rx="2" fill="#ff7b72" />
+      <rect x="60" y="0" width="26" height="12" rx="2" fill="#3fb950" />
+      <rect x="90" y="0" width="26" height="12" rx="2" fill="#d29922" />
+      <rect x="120" y="0" width="26" height="12" rx="2" fill="#58a6ff" />
+      <rect x="150" y="0" width="26" height="12" rx="2" fill="#bc8cff" />
+      <rect x="180" y="0" width="26" height="12" rx="2" fill="#39c5cf" />
+      <rect x="210" y="0" width="26" height="12" rx="2" fill="#f0f6fc" />
+    </g>
+  </g>
+</svg>
