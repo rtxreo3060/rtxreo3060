@@ -1,16 +1,59 @@
-## Hi there 👋
+<div align="center">
+  <img src="./assets/hero.svg" width="100%" alt="reeeo.exe banner" />
+</div>
 
-<!--
-**rtxreo3060/rtxreo3060** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<br />
 
-Here are some ideas to get you started:
+<div align="center">
+  <a href="https://prithibi-archive.vercel.app">
+    <img src="https://img.shields.io/badge/WEB-prithibi--archive-0d1117?style=for-the-badge&logo=vercel&logoColor=f0f6fc&labelColor=161b22" alt="Website" />
+  </a>
+  <a href="https://linkedin.com/in/deeptak-shaw-b124bb303">
+    <img src="https://img.shields.io/badge/LINKEDIN-Deeptak-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff&labelColor=161b22" alt="LinkedIn" />
+  </a>
+  <a href="https://x.com/DeeptakS">
+    <img src="https://img.shields.io/badge/X-@DeeptakS-0d1117?style=for-the-badge&logo=x&logoColor=f0f6fc&labelColor=161b22" alt="X" />
+  </a>
+  <a href="https://instagram.com/reeeo.exe">
+    <img src="https://img.shields.io/badge/IG-reeeo.exe-0d1117?style=for-the-badge&logo=instagram&logoColor=c9d1d9&labelColor=161b22" alt="Instagram" />
+  </a>
+  <a href="mailto:shaw.rio2005@gmail.com">
+    <img src="https://img.shields.io/badge/EMAIL-Reach_Out-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950&labelColor=161b22" alt="Email" />
+  </a>
+</div>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<br />
+
+<div align="center">
+  <img src="./assets/terminal.svg" width="100%" alt="Terminal bio" />
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### Tech Stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,nodejs,c,cpp,py,java,git,github,vscode,ps&theme=dark&perline=8" alt="Tech Stack" />
+</div>
+
+<div align="center">
+  <img src="./assets/divider.svg" width="100%" alt="" />
+</div>
+
+### Activity
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=rtxreo3060&background=0d1117&border=21262d&stroke=21262d&ring=58a6ff&fire=3fb950&currStreakNum=f0f6fc&sideNums=f0f6fc&currStreakLabel=58a6ff&sideLabels=8b949e&dates=6e7681&border_radius=12" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rtxreo3060/rtxreo3060/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rtxreo3060/rtxreo3060/output/github-contribution-grid-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/rtxreo3060/rtxreo3060/output/github-contribution-grid-snake-dark.svg" width="100%" />
+  </picture>
+</div>
