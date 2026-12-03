@@ -1,1 +1,83 @@
+<svg width="850" height="236" viewBox="0 0 850 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .mono {
+        font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+        font-size: 13px;
+      }
+      .title {
+        font-family: 'SF Mono', ui-monospace, monospace;
+        font-size: 11.5px;
+        fill: #8b949e;
+      }
+      .prompt { fill: #3fb950; font-weight: 600; }
+      .cmd { fill: #f0f6fc; }
+      .val { fill: #8b949e; }
+      .accent { fill: #58a6ff; }
 
+      .row { opacity: 0; animation: slideIn 0.45s ease-out forwards; }
+      .r1 { animation-delay: 0.2s; }
+      .r2 { animation-delay: 0.7s; }
+      .r3 { animation-delay: 1.2s; }
+      .r4 { animation-delay: 1.7s; }
+      .r5 { animation-delay: 2.2s; }
+
+      .cursor-block {
+        fill: #3fb950;
+        animation: blink 1s steps(1) infinite;
+      }
+
+      @keyframes slideIn {
+        from { opacity: 0; transform: translateY(5px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+    </style>
+  </defs>
+
+  
+  <rect x="1" y="1" width="848" height="234" rx="12" fill="#0d1117" stroke="#21262d" stroke-width="1.5" />
+
+  
+  <path d="M 1 13 Q 1 1 13 1 L 837 1 Q 849 1 849 13 L 849 36 L 1 36 Z" fill="#161b22" />
+  <line x1="1" y1="36" x2="849" y2="36" stroke="#21262d" stroke-width="1" />
+
+  
+  <circle cx="22" cy="18.5" r="5" fill="#ff5f56" opacity="0.8" />
+  <circle cx="40" cy="18.5" r="5" fill="#ffbd2e" opacity="0.8" />
+  <circle cx="58" cy="18.5" r="5" fill="#27c93f" opacity="0.8" />
+  <text x="425" y="22.5" text-anchor="middle" class="title">rtxreo3060 — zsh — ~/profile</text>
+
+  
+  <g class="row r1">
+    <text x="24" y="68" class="mono"><tspan class="prompt">~$</tspan> <tspan class="cmd">whoami</tspan></text>
+    <text x="205" y="68" class="mono val">Deeptak Shaw · CS Undergrad &amp; Full-Stack Builder</text>
+  </g>
+
+  
+  <g class="row r2">
+    <text x="24" y="102" class="mono"><tspan class="prompt">~$</tspan> <tspan class="cmd">cat stack.txt</tspan></text>
+    <text x="205" y="102" class="mono val">Next.js · React · TypeScript · WebGL/GLSL · Sanity · C++ · Java · Python</text>
+  </g>
+
+  
+  <g class="row r3">
+    <text x="24" y="136" class="mono"><tspan class="prompt">~$</tspan> <tspan class="cmd">git status</tspan></text>
+    <text x="205" y="136" class="mono val">shipping <tspan class="accent">prithibi-archive.vercel.app</tspan> (3D WebGL + Sanity CMS)</text>
+  </g>
+
+  
+  <g class="row r4">
+    <text x="24" y="170" class="mono"><tspan class="prompt">~$</tspan> <tspan class="cmd">echo $FOCUS</tspan></text>
+    <text x="205" y="170" class="mono val">Minimal dark UI, custom shaders &amp; systems from scratch</text>
+  </g>
+
+  
+  <g class="row r5">
+    <text x="24" y="204" class="mono"><tspan class="prompt">~$</tspan></text>
+    <rect x="48" y="192" width="8" height="15" rx="1.5" class="cursor-block" />
+  </g>
+</svg>
