@@ -35,12 +35,20 @@
 ### Tech Stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,nodejs,c,cpp,py,java,git,github,vscode,ps&theme=dark&perline=8" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,nodejs,c,py,java,swift,vercel,cloudflare,idea,webstorm,pycharm,vscode,git,github,ps&theme=dark&perline=7" alt="Tech Stack" />
 </div>
 
+<br />
+
 <div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
+  <img src="https://img.shields.io/badge/CMS-Sanity_Headless_CMS-0d1117?style=for-the-badge&logo=sanity&logoColor=F03E2F&labelColor=161b22" alt="Sanity Headless CMS" />
+  <img src="https://img.shields.io/badge/AI-Antigravity-0d1117?style=for-the-badge&labelColor=161b22" alt="Antigravity" />
+  <img src="https://img.shields.io/badge/AI-OpenAI_Codex-0d1117?style=for-the-badge&labelColor=161b22" alt="OpenAI Codex" />
+  <img src="https://img.shields.io/badge/AI-Claude_Code-0d1117?style=for-the-badge&logo=anthropic&logoColor=d97757&labelColor=161b22" alt="Claude Code" />
+  <img src="https://img.shields.io/badge/CLI-OpenCode-0d1117?style=for-the-badge&labelColor=161b22" alt="OpenCode" />
+  <img src="https://img.shields.io/badge/AI-T3_Code-0d1117?style=for-the-badge&labelColor=161b22" alt="T3 Code" />
 </div>
+
 
 ### Activity
 
