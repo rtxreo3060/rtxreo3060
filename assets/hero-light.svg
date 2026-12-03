@@ -1,1 +1,54 @@
+<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="lightGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#d0d7de" />
+    </pattern>
+    <style>
+      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .flash { animation: flashPulse 1.4s ease-in-out infinite; }
+      .spin { animation: spin 16s linear infinite; transform-origin: 0px 0px; }
+      @keyframes flashPulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes spin {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </defs>
 
+  <rect x="1" y="1" width="848" height="258" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" />
+  <rect x="2" y="2" width="846" height="256" rx="13" fill="url(#lightGrid)" opacity="0.65" />
+
+  
+  <rect x="44" y="34" width="290" height="26" rx="13" fill="#ffebe9" stroke="#ff8182" stroke-width="1" />
+  <circle class="flash" cx="60" cy="47" r="4" fill="#cf222e" />
+  <text x="74" y="51" class="mono" font-size="11" font-weight="700" fill="#cf222e" letter-spacing="0.7">WARNING // FLASHBANG DETECTED</text>
+
+  
+  <text x="44" y="122" class="mono" font-size="40" font-weight="700" fill="#1f2328" letter-spacing="-1">reeeo.exe // MY EYES</text>
+  <text x="44" y="160" class="sans" font-size="15.5" fill="#57606a">You are viewing this profile in Light Mode. Switch GitHub to Dark Mode</text>
+  <text x="44" y="182" class="sans" font-size="15.5" fill="#57606a">to unlock the actual HUD theme and save your retinas.</text>
+
+  
+  <rect x="44" y="202" width="335" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="211.5" y="220" text-anchor="middle" class="mono" font-size="11" fill="#24292f">Settings → Appearance → Dark default</text>
+
+  
+  <g transform="translate(715, 130)">
+    <g class="spin">
+      <circle cx="0" cy="0" r="62" stroke="#cf222e" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.45" />
+      <line x1="0" y1="-78" x2="0" y2="-66" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
+      <line x1="0" y1="66" x2="0" y2="78" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
+      <line x1="-78" y1="0" x2="-66" y2="0" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
+      <line x1="66" y1="0" x2="78" y2="0" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
+    </g>
+    <circle cx="0" cy="0" r="34" fill="#fff8c5" stroke="#d4a72c" stroke-width="2" />
+    
+    <rect x="-24" y="-8" width="20" height="13" rx="3" fill="#1f2328" />
+    <rect x="4" y="-8" width="20" height="13" rx="3" fill="#1f2328" />
+    <line x1="-4" y1="-3" x2="4" y2="-3" stroke="#1f2328" stroke-width="2.5" />
+  </g>
+</svg>
