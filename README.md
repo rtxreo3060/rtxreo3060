@@ -72,21 +72,13 @@
   <img src="./assets/divider.svg" width="100%" alt="" />
 </div>
 
-### Setup & Sound
+### Setup
 
 <div align="center">
   <img src="./assets/neofetch.svg" width="100%" alt="Neofetch workstation specs" />
 </div>
 
-<br />
 
-<div align="center">
-  <img src="./assets/audio.svg" width="100%" alt="On Repeat Audio Card" />
-</div>
-
-<div align="center">
-  <img src="./assets/divider.svg" width="100%" alt="" />
-</div>
 
 ### Activity & Telemetry
 
