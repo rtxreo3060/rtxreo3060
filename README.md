@@ -122,17 +122,17 @@
 ### Play Tic-Tac-Toe
 
 <!-- TTT:START -->
-<!-- TTT_STATE:_________:X -->
+<!-- TTT_STATE:X________:O -->
 
 <div align="center">
 
 | | | |
 |:---:|:---:|:---:|
-| [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A0&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A1&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A2&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) |
+| ❌ | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A1&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A2&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) |
 | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A3&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A4&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A5&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) |
 | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A6&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A7&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) | [⬜](https://github.com/rtxreo3060/rtxreo3060/issues/new?title=ttt%3Amove%3A8&body=Just+click+%27Submit+new+issue%27+to+place+your+move!) |
 
-Next turn: **❌** · Click any empty square to play!
+Next turn: **⭕** · Click any empty square to play (Last move by @rtxreo3060)
 
 </div>
 <!-- TTT:END -->
