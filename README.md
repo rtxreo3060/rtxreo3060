@@ -6,7 +6,7 @@
 
 <br />
 
-<div align="center"><a href="https://github.com/rtxreo3060/Simplex-135M"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/work-simplex-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/work-simplex.svg" /><img src="./assets/work-simplex.svg" width="412" alt="Simplex-135M" /></picture></a>&nbsp;&nbsp;<a href="https://prithibi-archive.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/work-prithibi-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/work-prithibi.svg" /><img src="./assets/work-prithibi.svg" width="412" alt="Prithibi Archive" /></picture></a></div>
+<div align="center"><a href="https://github.com/rtxreo3060/Simplex-135M"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/work-simplex-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/work-simplex.svg" /><img src="./assets/work-simplex.svg" width="418" alt="Simplex-135M" /></picture></a>&nbsp;<a href="https://prithibi-archive.vercel.app"><picture><source media="(prefers-color-scheme: light)" srcset="./assets/work-prithibi-light.svg" /><source media="(prefers-color-scheme: dark)" srcset="./assets/work-prithibi.svg" /><img src="./assets/work-prithibi.svg" width="418" alt="Prithibi Archive" /></picture></a></div>
 
 <br />
 
