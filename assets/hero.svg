@@ -1,48 +1,25 @@
-<svg width="840" height="176" viewBox="0 0 840 176" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="840" height="152" viewBox="0 0 840 152" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <linearGradient id="waveBlue" x1="510" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0" />
-      <stop offset="45%" stop-color="#58a6ff" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#3fb950" stop-opacity="0.35" />
-    </linearGradient>
-    <linearGradient id="waveSoft" x1="510" y1="0" x2="840" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#8b949e" stop-opacity="0" />
-      <stop offset="50%" stop-color="#58a6ff" stop-opacity="0.25" />
-      <stop offset="100%" stop-color="#8b949e" stop-opacity="0" />
-    </linearGradient>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
       .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
     </style>
   </defs>
 
-  <!-- Editorial Wordmark & Thesis (Transparent Canvas) -->
-  <text x="0" y="54" class="sans" font-size="38" font-weight="600" fill="#f0f6fc" letter-spacing="-1.3">Deeptak Shaw</text>
-  <text x="0" y="80" class="mono" font-size="12.5" fill="#58a6ff">reeeo.exe</text>
-  <text x="80" y="80" class="mono" font-size="12.5" fill="#6e7681">· Kolkata, IN</text>
+  <!-- Left: Editorial Identity -->
+  <text x="0" y="48" class="sans" font-size="36" font-weight="600" fill="#f0f6fc" letter-spacing="-1.2">Deeptak Shaw</text>
+  <text x="0" y="74" class="mono" font-size="12.5" fill="#8b949e">reeeo.exe · Kolkata, IN</text>
+  <text x="0" y="108" class="sans" font-size="14.5" fill="#c9d1d9">Training small language models from scratch &amp; crafting WebGL interfaces.</text>
 
-  <text x="0" y="116" class="sans" font-size="14.5" fill="#c9d1d9">Training small language models from scratch &amp; crafting WebGL interfaces.</text>
-  <text x="0" y="140" class="mono" font-size="11.5" fill="#8b949e">PyTorch · CUDA bfloat16 · Next.js · GLSL · Agentic Systems</text>
+  <!-- Right: Clean Lab Index (No decorative fluff) -->
+  <text x="580" y="42" class="mono" font-size="10" fill="#6e7681">MODEL</text>
+  <text x="840" y="42" text-anchor="end" class="mono" font-size="11" fill="#f0f6fc">Simplex-135M → 857M</text>
 
-  <!-- Right Side: Abstract Manifold / Shader Waveform (No Text Boxes) -->
-  <g opacity="0.95">
-    <!-- Subtle reference axes -->
-    <line x1="518" y1="92" x2="840" y2="92" stroke="#21262d" stroke-width="1" />
-    <line x1="600" y1="26" x2="600" y2="148" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3" />
-    <line x1="690" y1="26" x2="690" y2="148" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3" />
-    <line x1="780" y1="26" x2="780" y2="148" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3" />
+  <text x="580" y="72" class="mono" font-size="10" fill="#6e7681">WEB</text>
+  <text x="840" y="72" text-anchor="end" class="mono" font-size="11" fill="#c9d1d9">prithibi-archive.vercel.app</text>
 
-    <!-- Harmonic shader/loss curves -->
-    <path d="M 518 134 C 570 132, 595 48, 655 56 C 715 64, 735 124, 840 44" stroke="url(#waveSoft)" stroke-width="1" />
-    <path d="M 518 122 C 578 120, 610 64, 668 72 C 726 80, 748 112, 840 58" stroke="url(#waveSoft)" stroke-width="1" />
-    <path d="M 518 108 C 585 106, 622 80, 682 86 C 742 92, 764 98, 840 72" stroke="url(#waveSoft)" stroke-width="1" />
-    <path d="M 518 46 C 572 48, 596 128, 664 114 C 732 100, 766 42, 840 36" stroke="url(#waveBlue)" stroke-width="1.6" />
+  <text x="580" y="102" class="mono" font-size="10" fill="#6e7681">LAB</text>
+  <text x="840" y="102" text-anchor="end" class="mono" font-size="11" fill="#8b949e">RTX 3060 12 GB · bfloat16</text>
 
-    <!-- Plotted nodes -->
-    <circle cx="600" cy="84" r="2.8" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
-    <circle cx="690" cy="107" r="2.8" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
-    <circle cx="780" cy="55" r="3" fill="#3fb950" />
-  </g>
-
-  <line x1="0" y1="175" x2="840" y2="175" stroke="#21262d" stroke-width="1" />
+  <line x1="0" y1="151.5" x2="840" y2="151.5" stroke="#21262d" stroke-width="1" />
 </svg>

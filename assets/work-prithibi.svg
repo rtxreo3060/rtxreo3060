@@ -1,12 +1,12 @@
-<svg width="404" height="248" viewBox="0 0 404 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="412" height="236" viewBox="0 0 412 236" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <radialGradient id="earthAtmos" cx="46%" cy="42%" r="58%">
+    <radialGradient id="earthAtmos2" cx="46%" cy="42%" r="58%">
       <stop offset="0%" stop-color="#3fb950" stop-opacity="0.14" />
       <stop offset="60%" stop-color="#58a6ff" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
     </radialGradient>
-    <clipPath id="globeClip">
-      <circle cx="0" cy="0" r="56" />
+    <clipPath id="globeClip2">
+      <circle cx="0" cy="0" r="54" />
     </clipPath>
     <style>
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
@@ -14,63 +14,58 @@
     </style>
   </defs>
 
-  <line x1="0" y1="0.5" x2="404" y2="0.5" stroke="#30363d" stroke-width="1" />
+  <line x1="0" y1="0.5" x2="412" y2="0.5" stroke="#30363d" stroke-width="1" />
 
   <!-- Header -->
-  <text x="0" y="28" class="sans" font-size="19" font-weight="600" fill="#f0f6fc" letter-spacing="-0.4">Prithibi Archive</text>
-  <text x="404" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#3fb950">Next.js · WebGL / GLSL</text>
+  <text x="0" y="27" class="sans" font-size="18.5" font-weight="600" fill="#f0f6fc" letter-spacing="-0.4">Prithibi Archive <tspan fill="#3fb950" font-size="15">↗</tspan></text>
+  <text x="412" y="27" text-anchor="end" class="mono" font-size="10.5" fill="#3fb950">Next.js · WebGL / GLSL</text>
 
   <!-- Left Visual: 23.4deg Tilted Geodesic Earth Wireframe -->
-  <circle cx="88" cy="118" r="70" fill="url(#earthAtmos)" />
-  <g transform="translate(88, 118) rotate(-23.4)">
-    <!-- Axial line -->
-    <line x1="0" y1="-66" x2="0" y2="66" stroke="#30363d" stroke-width="0.9" stroke-dasharray="2 3" />
+  <circle cx="84" cy="112" r="68" fill="url(#earthAtmos2)" />
+  <g transform="translate(84, 112) rotate(-23.4)">
+    <line x1="0" y1="-63" x2="0" y2="63" stroke="#30363d" stroke-width="0.9" stroke-dasharray="2 3" />
 
-    <!-- Meridians & Latitudes clipped to sphere -->
-    <g clip-path="url(#globeClip)">
-      <ellipse cx="0" cy="0" rx="16" ry="56" stroke="#30363d" stroke-width="0.9" />
-      <ellipse cx="0" cy="0" rx="34" ry="56" stroke="#3fb950" stroke-width="0.9" stroke-opacity="0.5" />
-      <ellipse cx="0" cy="0" rx="48" ry="56" stroke="#30363d" stroke-width="0.8" />
-      <!-- Equator & parallels -->
-      <ellipse cx="0" cy="0" rx="56" ry="15" stroke="#58a6ff" stroke-width="1" stroke-opacity="0.7" />
-      <ellipse cx="0" cy="-28" rx="49" ry="11" stroke="#30363d" stroke-width="0.85" />
-      <ellipse cx="0" cy="28" rx="49" ry="11" stroke="#30363d" stroke-width="0.85" />
+    <g clip-path="url(#globeClip2)">
+      <ellipse cx="0" cy="0" rx="15" ry="54" stroke="#30363d" stroke-width="0.9" />
+      <ellipse cx="0" cy="0" rx="33" ry="54" stroke="#3fb950" stroke-width="0.9" stroke-opacity="0.55" />
+      <ellipse cx="0" cy="0" rx="46" ry="54" stroke="#30363d" stroke-width="0.8" />
+      <ellipse cx="0" cy="0" rx="54" ry="14" stroke="#58a6ff" stroke-width="1" stroke-opacity="0.75" />
+      <ellipse cx="0" cy="-27" rx="47" ry="10.5" stroke="#30363d" stroke-width="0.85" />
+      <ellipse cx="0" cy="27" rx="47" ry="10.5" stroke="#30363d" stroke-width="0.85" />
     </g>
 
-    <!-- Limb -->
-    <circle cx="0" cy="0" r="56" stroke="#8b949e" stroke-width="1.1" stroke-opacity="0.65" />
-    <path d="M -42 -37 A 56 56 0 0 1 40 -39" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" opacity="0.8" />
+    <circle cx="0" cy="0" r="54" stroke="#8b949e" stroke-width="1.1" stroke-opacity="0.7" />
+    <path d="M -40 -36 A 54 54 0 0 1 38 -38" stroke="#3fb950" stroke-width="1.6" stroke-linecap="round" opacity="0.85" />
 
-    <!-- Coordinate nodes -->
-    <circle cx="18" cy="-14" r="2.5" fill="#3fb950" />
-    <circle cx="-26" cy="10" r="2" fill="#58a6ff" />
-    <circle cx="29" cy="24" r="1.8" fill="#f0f6fc" opacity="0.8" />
+    <circle cx="17" cy="-13" r="2.5" fill="#3fb950" />
+    <circle cx="-25" cy="10" r="2" fill="#58a6ff" />
+    <circle cx="28" cy="23" r="1.8" fill="#f0f6fc" opacity="0.85" />
   </g>
 
   <!-- Right Visual: Render & Content Architecture -->
-  <g transform="translate(190, 56)">
-    <line x1="10" y1="14" x2="10" y2="112" stroke="#30363d" stroke-width="1" stroke-dasharray="2 2" />
+  <g transform="translate(186, 52)">
+    <line x1="10" y1="14" x2="10" y2="108" stroke="#30363d" stroke-width="1" stroke-dasharray="2 2" />
 
     <circle cx="10" cy="14" r="3" fill="#3fb950" />
     <text x="24" y="17.5" class="mono" font-size="10.5" font-weight="600" fill="#f0f6fc">GLSL Shader Earth</text>
-    <text x="214" y="17.5" text-anchor="end" class="mono" font-size="9.5" fill="#6e7681">60fps WebGL</text>
+    <text x="226" y="17.5" text-anchor="end" class="mono" font-size="9.5" fill="#8b949e">WebGL</text>
 
-    <circle cx="10" cy="46" r="2.5" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
-    <text x="24" y="49.5" class="mono" font-size="10.5" fill="#c9d1d9">Next.js + TypeScript</text>
-    <text x="214" y="49.5" text-anchor="end" class="mono" font-size="9.5" fill="#6e7681">App Router</text>
+    <circle cx="10" cy="45" r="2.5" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
+    <text x="24" y="48.5" class="mono" font-size="10.5" fill="#c9d1d9">Next.js + TypeScript</text>
+    <text x="226" y="48.5" text-anchor="end" class="mono" font-size="9.5" fill="#8b949e">SSR</text>
 
-    <circle cx="10" cy="78" r="2.5" fill="#0d1117" stroke="#8b949e" stroke-width="1.5" />
-    <text x="24" y="81.5" class="mono" font-size="10.5" fill="#c9d1d9">Sanity Headless CMS</text>
-    <text x="214" y="81.5" text-anchor="end" class="mono" font-size="9.5" fill="#6e7681">Archive</text>
+    <circle cx="10" cy="76" r="2.5" fill="#0d1117" stroke="#8b949e" stroke-width="1.5" />
+    <text x="24" y="79.5" class="mono" font-size="10.5" fill="#c9d1d9">Sanity Headless CMS</text>
+    <text x="226" y="79.5" text-anchor="end" class="mono" font-size="9.5" fill="#8b949e">Data</text>
 
-    <circle cx="10" cy="110" r="2.5" fill="#0d1117" stroke="#3fb950" stroke-width="1.5" />
-    <text x="24" y="113.5" class="mono" font-size="10.5" fill="#c9d1d9">Vercel Production</text>
-    <text x="214" y="113.5" text-anchor="end" class="mono" font-size="9.5" fill="#3fb950">Live</text>
+    <circle cx="10" cy="107" r="2.5" fill="#0d1117" stroke="#3fb950" stroke-width="1.5" />
+    <text x="24" y="110.5" class="mono" font-size="10.5" fill="#c9d1d9">Vercel Production</text>
+    <text x="226" y="110.5" text-anchor="end" class="mono" font-size="9.5" fill="#3fb950">Live</text>
   </g>
 
-  <!-- Minimal Caption -->
-  <text x="0" y="212" class="sans" font-size="12.5" fill="#8b949e">Production web platform with custom 3D Earth shaders.</text>
-  <text x="0" y="231" class="mono" font-size="10" fill="#6e7681">Next.js · TypeScript · WebGL/GLSL · Tailwind · Sanity</text>
+  <!-- Clean Caption -->
+  <text x="0" y="202" class="sans" font-size="12.5" fill="#c9d1d9">Production web platform with custom 3D Earth shaders.</text>
+  <text x="0" y="220" class="mono" font-size="10" fill="#8b949e">Next.js · TypeScript · WebGL/GLSL · Tailwind · Sanity</text>
 
-  <line x1="0" y1="247.5" x2="404" y2="247.5" stroke="#21262d" stroke-width="1" />
+  <line x1="0" y1="235.5" x2="412" y2="235.5" stroke="#21262d" stroke-width="1" />
 </svg>

@@ -19,9 +19,9 @@ stroke: #58a6ff;
 fill: #58a6ff;
 fill-opacity: 0.22;
 }
-.cont-top-0 { fill: #161b22; }
-.cont-left-0 { fill: #12171e; }
-.cont-right-0 { fill: #0f1319; }
+.cont-top-0 { fill: #1f2630; }
+.cont-left-0 { fill: #181e27; }
+.cont-right-0 { fill: #131820; }
 .cont-top-1 { fill: #1f6feb; }
 .cont-left-1 { fill: #195bc2; }
 .cont-right-1 { fill: #144a9e; }
@@ -76,6 +76,11 @@ def polish_svg(path: Path, style_body: str) -> None:
         content,
         count=1,
         flags=re.DOTALL,
+    )
+    updated = re.sub(
+        r'(<text[^>]*dominant-baseline="auto"\s+)x="3\.12"',
+        r'\1x="7.5"',
+        updated,
     )
     path.write_text(updated, encoding="utf-8")
 
