@@ -1,0 +1,78 @@
+<svg width="404" height="248" viewBox="0 0 404 248" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="curveGrad" x1="214" y1="150" x2="386" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3fb950" />
+      <stop offset="100%" stop-color="#58a6ff" />
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="66" x2="0" y2="162" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#58a6ff" stop-opacity="0" />
+    </linearGradient>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <line x1="0" y1="0.5" x2="404" y2="0.5" stroke="#30363d" stroke-width="1" />
+
+  <!-- Header -->
+  <text x="0" y="28" class="sans" font-size="19" font-weight="600" fill="#f0f6fc" letter-spacing="-0.4">Simplex-135M</text>
+  <text x="404" y="28" text-anchor="end" class="mono" font-size="10.5" fill="#58a6ff">PyTorch · CUDA bf16</text>
+
+  <!-- Left Visual: Minimal Transformer Stack -->
+  <g transform="translate(8, 50)">
+    <rect x="16" y="0" width="150" height="24" rx="4" stroke="#30363d" stroke-width="1" />
+    <text x="91" y="15.5" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">Embed 50,304 × 576</text>
+
+    <line x1="91" y1="24" x2="91" y2="34" stroke="#30363d" stroke-width="1" />
+
+    <!-- x30 Layer Bracket -->
+    <path d="M 8 34 L 4 34 L 4 98 L 8 98" stroke="#58a6ff" stroke-width="1" opacity="0.7" />
+    <text x="-1" y="69" class="mono" font-size="8.5" fill="#58a6ff" transform="rotate(-90 -1 69)" text-anchor="middle">×30</text>
+
+    <rect x="16" y="34" width="150" height="28" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="91" y="51.5" text-anchor="middle" class="mono" font-size="9.5" fill="#f0f6fc">RMSNorm · GQA 9:3 · RoPE</text>
+
+    <line x1="91" y1="62" x2="91" y2="70" stroke="#30363d" stroke-width="1" />
+
+    <rect x="16" y="70" width="150" height="28" rx="4" fill="#161b22" stroke="#30363d" stroke-width="1" />
+    <text x="91" y="87.5" text-anchor="middle" class="mono" font-size="9.5" fill="#f0f6fc">RMSNorm · SwiGLU 1536</text>
+
+    <line x1="91" y1="98" x2="91" y2="108" stroke="#30363d" stroke-width="1" />
+
+    <rect x="16" y="108" width="150" height="24" rx="4" stroke="#30363d" stroke-width="1" stroke-dasharray="3 2" />
+    <text x="91" y="123.5" text-anchor="middle" class="mono" font-size="9.5" fill="#8b949e">Chunked CE · KV Cache</text>
+  </g>
+
+  <!-- Right Visual: Parameter Scaling Curve -->
+  <g>
+    <line x1="204" y1="162" x2="396" y2="162" stroke="#21262d" stroke-width="1" />
+    <line x1="226" y1="62" x2="226" y2="162" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3" />
+    <line x1="306" y1="62" x2="306" y2="162" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3" />
+    <line x1="382" y1="62" x2="382" y2="162" stroke="#21262d" stroke-width="1" stroke-dasharray="2 3" />
+
+    <!-- Area & Curve -->
+    <path d="M 226 144 C 258 138, 276 112, 306 98 C 336 84, 358 76, 382 70 L 382 162 L 226 162 Z" fill="url(#areaGrad)" />
+    <path d="M 226 144 C 258 138, 276 112, 306 98 C 336 84, 358 76, 382 70" stroke="url(#curveGrad)" stroke-width="1.8" stroke-linecap="round" />
+
+    <!-- Nodes -->
+    <circle cx="226" cy="144" r="3.5" fill="#3fb950" />
+    <text x="226" y="133" text-anchor="middle" class="mono" font-size="8.5" fill="#3fb950">1.73</text>
+    <text x="226" y="177" text-anchor="middle" class="mono" font-size="9.5" fill="#c9d1d9">135M</text>
+
+    <circle cx="306" cy="98" r="3" fill="#0d1117" stroke="#58a6ff" stroke-width="1.5" />
+    <text x="306" y="87" text-anchor="middle" class="mono" font-size="8.5" fill="#8b949e">28L</text>
+    <text x="306" y="177" text-anchor="middle" class="mono" font-size="9.5" fill="#8b949e">760M</text>
+
+    <circle cx="382" cy="70" r="3.5" fill="#0d1117" stroke="#58a6ff" stroke-width="1.8" />
+    <text x="382" y="59" text-anchor="middle" class="mono" font-size="8.5" fill="#58a6ff">12 GB</text>
+    <text x="382" y="177" text-anchor="middle" class="mono" font-size="9.5" fill="#f0f6fc">857M</text>
+  </g>
+
+  <!-- Minimal Caption -->
+  <text x="0" y="212" class="sans" font-size="12.5" fill="#8b949e">Decoder-only SLM trained from scratch on one RTX 3060.</text>
+  <text x="0" y="231" class="mono" font-size="10" fill="#6e7681">TinyStories → FineWeb-Edu 500M → 1.06B Replay → SFT / DPO</text>
+
+  <line x1="0" y1="247.5" x2="404" y2="247.5" stroke="#21262d" stroke-width="1" />
+</svg>
