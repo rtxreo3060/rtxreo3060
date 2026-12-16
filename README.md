@@ -127,11 +127,6 @@
 | `2026-12-03` | [@rtxreo3060](https://github.com/rtxreo3060) | Guestbook initialized. Leave a note! |
 <!-- GUESTBOOK:END -->
 
-<br />
-
-<details>
-  <summary><code>▶ side-quest
-
   <br />
 
   ```text
