@@ -1,0 +1,102 @@
+<svg width="860" height="320" viewBox="0 0 860 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect x="0.5" y="0.5" width="859" height="319" rx="10" fill="#ffffff" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Top Header Strip -->
+  <path d="M 0.5 10.5 Q 0.5 0.5 10.5 0.5 L 849.5 0.5 Q 859.5 0.5 859.5 10.5 L 859.5 44 L 0.5 44 Z" fill="#f6f8fa" />
+  <line x1="0.5" y1="44" x2="859.5" y2="44" stroke="#d0d7de" stroke-width="1" />
+  <text x="28" y="27" class="mono" font-size="10.5" font-weight="600" fill="#1f2328" letter-spacing="1.2">FIGURE 01 · SIMPLEX-135M ARCHITECTURE &amp; SCALING SPEC</text>
+  <text x="832" y="27" text-anchor="end" class="mono" font-size="10" fill="#0969da" letter-spacing="0.8">PYTORCH · RTX 3060 12 GB · BFLOAT16</text>
+
+  <!-- Left Column: Transformer Topology -->
+  <rect x="46" y="62" width="320" height="36" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="206" y="77" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1f2328">Token Embeddings (Weight-Tied)</text>
+  <text x="206" y="91" text-anchor="middle" class="mono" font-size="9.5" fill="#57606a">tiktoken gpt2 · vocab 50,304 · d_model 576</text>
+
+  <line x1="206" y1="98" x2="206" y2="112" stroke="#afb8c1" stroke-width="1.2" />
+
+  <!-- 30x Decoder Frame -->
+  <rect x="28" y="112" width="356" height="140" rx="8" fill="#ffffff" stroke="#afb8c1" stroke-width="1" stroke-dasharray="4 3" />
+  <text x="372" y="128" text-anchor="end" class="mono" font-size="9.5" font-weight="600" fill="#0969da" letter-spacing="0.8">×30 LAYERS</text>
+
+  <rect x="46" y="136" width="320" height="46" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="206" y="155" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1f2328">Pre-RMSNorm → Grouped-Query Attention</text>
+  <text x="206" y="171" text-anchor="middle" class="mono" font-size="9.5" fill="#57606a">9 Query / 3 KV Heads · RoPE · SDPA Flash Path</text>
+
+  <line x1="206" y1="182" x2="206" y2="194" stroke="#afb8c1" stroke-width="1.2" />
+
+  <rect x="46" y="194" width="320" height="46" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="206" y="213" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#1f2328">Pre-RMSNorm → SwiGLU Feed-Forward</text>
+  <text x="206" y="229" text-anchor="middle" class="mono" font-size="9.5" fill="#57606a">576 → 1536 → 576 · Residual Stream</text>
+
+  <line x1="206" y1="252" x2="206" y2="264" stroke="#afb8c1" stroke-width="1.2" />
+
+  <rect x="46" y="264" width="320" height="36" rx="6" fill="#f0f6ff" stroke="#0969da" stroke-opacity="0.45" stroke-width="1" />
+  <text x="206" y="280" text-anchor="middle" class="mono" font-size="11" font-weight="600" fill="#0969da">Chunked Cross-Entropy · KV-Cached Decode</text>
+  <text x="206" y="293" text-anchor="middle" class="mono" font-size="9.5" fill="#57606a">Single-GPU bfloat16 CUDA Inference</text>
+
+  <!-- Vertical Column Divider -->
+  <line x1="412" y1="58" x2="412" y2="302" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Right Column Top: Model Scaling Matrix -->
+  <text x="434" y="72" class="mono" font-size="10" fill="#57606a" letter-spacing="1.4">SCALING MATRIX</text>
+
+  <text x="440" y="96" class="mono" font-size="9.5" fill="#6e7781">CONFIG</text>
+  <text x="502" y="96" class="mono" font-size="9.5" fill="#6e7781">PARAMS</text>
+  <text x="572" y="96" class="mono" font-size="9.5" fill="#6e7781">L / HIDDEN</text>
+  <text x="658" y="96" class="mono" font-size="9.5" fill="#6e7781">Q / KV</text>
+  <text x="826" y="96" text-anchor="end" class="mono" font-size="9.5" fill="#6e7781">TARGET</text>
+
+  <line x1="434" y1="104" x2="832" y2="104" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Row 135M -->
+  <rect x="434" y="110" width="398" height="22" rx="4" fill="#f6f8fa" />
+  <text x="440" y="125" class="mono" font-size="10.5" font-weight="700" fill="#0969da">135M</text>
+  <text x="502" y="125" class="mono" font-size="10.5" fill="#1f2328">135.2M</text>
+  <text x="572" y="125" class="mono" font-size="10.5" fill="#424a53">30 / 576</text>
+  <text x="658" y="125" class="mono" font-size="10.5" fill="#424a53">9 / 3</text>
+  <text x="826" y="125" text-anchor="end" class="mono" font-size="10" fill="#1a7f37">Active Baseline</text>
+
+  <!-- Row 760M -->
+  <text x="440" y="149" class="mono" font-size="10.5" font-weight="600" fill="#24292f">760M</text>
+  <text x="502" y="149" class="mono" font-size="10.5" fill="#24292f">760.0M</text>
+  <text x="572" y="149" class="mono" font-size="10.5" fill="#57606a">28 / 1536</text>
+  <text x="658" y="149" class="mono" font-size="10.5" fill="#57606a">24 / 4</text>
+  <text x="826" y="149" text-anchor="end" class="mono" font-size="10" fill="#57606a">Mid-Scale Bridge</text>
+
+  <!-- Row 857M -->
+  <text x="440" y="172" class="mono" font-size="10.5" font-weight="600" fill="#1f2328">857M</text>
+  <text x="502" y="172" class="mono" font-size="10.5" fill="#1f2328">857.5M</text>
+  <text x="572" y="172" class="mono" font-size="10.5" fill="#57606a">32 / 1536</text>
+  <text x="658" y="172" class="mono" font-size="10.5" fill="#57606a">24 / 4</text>
+  <text x="826" y="172" text-anchor="end" class="mono" font-size="10" fill="#0969da">12 GB VRAM Goal</text>
+
+  <line x1="434" y1="188" x2="832" y2="188" stroke="#d8dee4" stroke-width="1" />
+
+  <!-- Right Column Bottom: Training Progression -->
+  <text x="434" y="208" class="mono" font-size="10" fill="#57606a" letter-spacing="1.4">TRAINING &amp; ALIGNMENT PIPELINE</text>
+
+  <!-- Stage 0 -->
+  <rect x="434" y="220" width="398" height="24" rx="4" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="444" y="236" class="mono" font-size="10" font-weight="600" fill="#1a7f37">STAGE 0</text>
+  <text x="508" y="236" class="mono" font-size="10" fill="#424a53">TinyStories · 760 steps</text>
+  <text x="822" y="236" text-anchor="end" class="mono" font-size="10" fill="#1f2328">loss 1.7294 · PPL 5.64</text>
+
+  <!-- Stage 1 -->
+  <rect x="434" y="250" width="398" height="24" rx="4" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="444" y="266" class="mono" font-size="10" font-weight="600" fill="#1a7f37">STAGE 1</text>
+  <text x="508" y="266" class="mono" font-size="10" fill="#424a53">FineWeb-Edu · 500M tok</text>
+  <text x="822" y="266" text-anchor="end" class="mono" font-size="10" fill="#1f2328">loss 3.6221 · PPL 37.41</text>
+
+  <!-- Stage 2+ -->
+  <rect x="434" y="280" width="398" height="24" rx="4" fill="#f0f6ff" stroke="#0969da" stroke-opacity="0.35" stroke-width="1" />
+  <text x="444" y="296" class="mono" font-size="10" font-weight="600" fill="#0969da">STAGE 2+</text>
+  <text x="508" y="296" class="mono" font-size="10" fill="#1f2328">1.06B Replay Mix</text>
+  <text x="822" y="296" text-anchor="end" class="mono" font-size="10" fill="#0969da">SFT (SmolTalk) → DPO → 857M</text>
+</svg>

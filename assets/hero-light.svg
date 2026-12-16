@@ -1,54 +1,82 @@
-<svg width="850" height="260" viewBox="0 0 850 260" fill="none" xmlns="http://www.w3.org/2000/svg">
+<svg width="860" height="270" viewBox="0 0 860 270" fill="none" xmlns="http://www.w3.org/2000/svg">
   <defs>
-    <pattern id="lightGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#d0d7de" />
+    <pattern id="microGridLight" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#eef1f4" stroke-width="0.75" />
     </pattern>
+
+    <radialGradient id="ambientLight" cx="76%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#0969da" stop-opacity="0.06" />
+      <stop offset="65%" stop-color="#0969da" stop-opacity="0.015" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+    </radialGradient>
+
+    <clipPath id="heroClipLight">
+      <rect x="0.5" y="0.5" width="859" height="269" rx="10" />
+    </clipPath>
+
     <style>
-      .mono { font-family: 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
       .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; }
-      .flash { animation: flashPulse 1.4s ease-in-out infinite; }
-      .spin { animation: spin 16s linear infinite; transform-origin: 0px 0px; }
-      @keyframes flashPulse {
-        0%, 100% { opacity: 1; }
-        50% { opacity: 0.35; }
+      .mono { font-family: 'SF Mono', 'Fira Code', 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .pulse { animation: subtlePulse 3.6s ease-in-out infinite; }
+      @keyframes subtlePulse {
+        0%, 100% { opacity: 0.45; }
+        50% { opacity: 1; }
       }
-      @keyframes spin {
-        from { transform: rotate(0deg); }
-        to { transform: rotate(360deg); }
+      @media (prefers-reduced-motion: reduce) {
+        .pulse { animation: none; opacity: 0.9; }
       }
     </style>
   </defs>
 
-  <rect x="1" y="1" width="848" height="258" rx="14" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5" />
-  <rect x="2" y="2" width="846" height="256" rx="13" fill="url(#lightGrid)" opacity="0.65" />
-
-  
-  <rect x="44" y="34" width="290" height="26" rx="13" fill="#ffebe9" stroke="#ff8182" stroke-width="1" />
-  <circle class="flash" cx="60" cy="47" r="4" fill="#cf222e" />
-  <text x="74" y="51" class="mono" font-size="11" font-weight="700" fill="#cf222e" letter-spacing="0.7">WARNING // FLASHBANG DETECTED</text>
-
-  
-  <text x="44" y="122" class="mono" font-size="40" font-weight="700" fill="#1f2328" letter-spacing="-1">reeeo.exe // MY EYES</text>
-  <text x="44" y="160" class="sans" font-size="15.5" fill="#57606a">You are viewing this profile in Light Mode. Switch GitHub to Dark Mode</text>
-  <text x="44" y="182" class="sans" font-size="15.5" fill="#57606a">to unlock the actual HUD theme and save your retinas.</text>
-
-  
-  <rect x="44" y="202" width="335" height="28" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
-  <text x="211.5" y="220" text-anchor="middle" class="mono" font-size="11" fill="#24292f">Settings → Appearance → Dark default</text>
-
-  
-  <g transform="translate(715, 130)">
-    <g class="spin">
-      <circle cx="0" cy="0" r="62" stroke="#cf222e" stroke-width="1.2" stroke-dasharray="6 8" opacity="0.45" />
-      <line x1="0" y1="-78" x2="0" y2="-66" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
-      <line x1="0" y1="66" x2="0" y2="78" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
-      <line x1="-78" y1="0" x2="-66" y2="0" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
-      <line x1="66" y1="0" x2="78" y2="0" stroke="#cf222e" stroke-width="2" stroke-linecap="round" />
-    </g>
-    <circle cx="0" cy="0" r="34" fill="#fff8c5" stroke="#d4a72c" stroke-width="2" />
-    
-    <rect x="-24" y="-8" width="20" height="13" rx="3" fill="#1f2328" />
-    <rect x="4" y="-8" width="20" height="13" rx="3" fill="#1f2328" />
-    <line x1="-4" y1="-3" x2="4" y2="-3" stroke="#1f2328" stroke-width="2.5" />
+  <g clip-path="url(#heroClipLight)">
+    <rect x="0.5" y="0.5" width="859" height="269" rx="10" fill="#ffffff" />
+    <rect x="0.5" y="0.5" width="859" height="269" fill="url(#microGridLight)" />
+    <rect x="0.5" y="0.5" width="859" height="269" fill="url(#ambientLight)" />
+    <line x1="518" y1="24" x2="518" y2="246" stroke="#d0d7de" stroke-width="1" />
   </g>
+
+  <rect x="0.5" y="0.5" width="859" height="269" rx="10" stroke="#d0d7de" stroke-width="1" />
+
+  <!-- Left Column: Identity & Thesis -->
+  <text x="36" y="46" class="mono" font-size="10.5" fill="#57606a" letter-spacing="1.6">DEEPTAK SHAW · KOLKATA, IN</text>
+
+  <text x="36" y="102" class="sans" font-size="40" font-weight="700" fill="#1f2328" letter-spacing="-1.2">reeeo.exe</text>
+  <text x="234" y="102" class="mono" font-size="13" fill="#0969da">@rtxreo3060</text>
+
+  <text x="36" y="140" class="sans" font-size="14" fill="#424a53">Building decoder-only language models from scratch in PyTorch</text>
+  <text x="36" y="161" class="sans" font-size="14" fill="#424a53">and shader-driven web platforms on Next.js &amp; WebGL.</text>
+
+  <line x1="36" y1="194" x2="482" y2="194" stroke="#d8dee4" stroke-width="1" />
+
+  <text x="36" y="218" class="mono" font-size="10.5" fill="#6e7781">FOCUS</text>
+  <text x="92" y="218" class="mono" font-size="10.5" fill="#1f2328">135M → 857M SLM · Custom GLSL · Agentic Tooling</text>
+
+  <text x="36" y="239" class="mono" font-size="10.5" fill="#6e7781">LAB</text>
+  <text x="92" y="239" class="mono" font-size="10.5" fill="#57606a">B.Tech CSE · Single-GPU RTX 3060 12 GB (bfloat16)</text>
+
+  <!-- Right Column: Architectural Signal Stack -->
+  <text x="546" y="46" class="mono" font-size="10" fill="#6e7781" letter-spacing="1.4">SYSTEMS TOPOLOGY</text>
+  <text x="824" y="46" text-anchor="end" class="mono" font-size="10" fill="#0969da">2026</text>
+
+  <line x1="564" y1="78" x2="564" y2="226" stroke="#d0d7de" stroke-width="1" stroke-dasharray="2 3" />
+
+  <circle cx="564" cy="82" r="3.5" fill="#0969da" class="pulse" />
+  <rect x="582" y="64" width="242" height="38" rx="6" fill="#f6f8fa" stroke="#d0d7de" stroke-width="1" />
+  <text x="594" y="80" class="mono" font-size="11" font-weight="600" fill="#1f2328">Simplex-135M / 857M</text>
+  <text x="594" y="94" class="mono" font-size="9.5" fill="#57606a">Pre-RMSNorm · RoPE · GQA 9:3 · SwiGLU</text>
+
+  <circle cx="564" cy="130" r="3" fill="#ffffff" stroke="#0969da" stroke-width="1.5" />
+  <rect x="582" y="112" width="242" height="38" rx="6" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="594" y="128" class="mono" font-size="11" font-weight="600" fill="#24292f">Post-Training &amp; Inference</text>
+  <text x="594" y="142" class="mono" font-size="9.5" fill="#57606a">Chunked CE · CUDA bfloat16 KV Cache</text>
+
+  <circle cx="564" cy="178" r="3" fill="#ffffff" stroke="#1a7f37" stroke-width="1.5" />
+  <rect x="582" y="160" width="242" height="38" rx="6" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="594" y="176" class="mono" font-size="11" font-weight="600" fill="#24292f">Prithibi Archive</text>
+  <text x="594" y="190" class="mono" font-size="9.5" fill="#57606a">Next.js · WebGL/GLSL Earth · Sanity</text>
+
+  <circle cx="564" cy="226" r="3" fill="#ffffff" stroke="#6e7781" stroke-width="1.5" />
+  <rect x="582" y="208" width="242" height="38" rx="6" fill="#ffffff" stroke="#d8dee4" stroke-width="1" />
+  <text x="594" y="224" class="mono" font-size="11" font-weight="600" fill="#24292f">Systems &amp; Tooling</text>
+  <text x="594" y="238" class="mono" font-size="9.5" fill="#57606a">Java OOP · Atomic I/O · AI Agents</text>
 </svg>
