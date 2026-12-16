@@ -130,7 +130,7 @@
 <br />
 
 <details>
-  <summary><code>▶ cat ~/.side-quests</code></summary>
+  <summary><code>▶ side-quest
 
   <br />
 
